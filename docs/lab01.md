@@ -21,6 +21,7 @@
 เหตุการณ์นี้แสดงให้เห็นว่า แม้แต่บริษัทเทคโนโลยีขนาดใหญ่อย่าง Google ก็สามารถเกิดความผิดพลาดของซอฟต์แวร์ได้ และเมื่อระบบสำคัญที่ใช้ร่วมกันหลายบริการเกิดปัญหา ก็อาจส่งผลกระทบต่อผู้ใช้งานจำนวนมากทั่วโลกได้
 
 ### แหล่งที่มาของข้อมูล
+
 https://status.cloud.google.com/incidents/cFXPsFUnUELR8U2bQeGz?utm_source=chatgpt.com
 
 https://status.cloud.google.com/incident/zall/20013?trk=public_post_comment-text&utm_source=chatgpt.com
